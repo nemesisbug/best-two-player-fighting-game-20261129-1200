@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNACK CLASH — Pepper Jack vs Sundae</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage-wrap">
+  <canvas id="game" width="960" height="540" aria-label="SNACK CLASH fighting game"></canvas>
+  <section id="controls">
+    <div class="player p1">
+      <h2>Player 1 — Pepper Jack</h2>
+      <p><b>A / D</b> move &nbsp; <b>W</b> jump &nbsp; <b>S</b> crouch-block</p>
+      <p><b>F</b> jab &nbsp; <b>G</b> kick &nbsp; <b>S + G</b> sweep &nbsp; <b>H</b> Spice Burst</p>
+    </div>
+    <div class="player p2">
+      <h2>Player 2 — Sundae</h2>
+      <p><b>&larr; / &rarr;</b> move &nbsp; <b>&uarr;</b> jump &nbsp; <b>&darr;</b> crouch-block</p>
+      <p><b>,</b> jab &nbsp; <b>.</b> kick &nbsp; <b>&darr; + .</b> sweep &nbsp; <b>/</b> Snowball</p>
+    </div>
+    <p class="meta">Best of 3 rounds &bull; 60 seconds a round &bull; first to 2 rounds wins.
+    Press <b>Enter</b> to fight, <b>M</b> to mute. Player 2 is CPU until you press an arrow key.</p>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
